@@ -1,5 +1,5 @@
 {
-  "version": "1.7",
-  "url": "https://raw.githubusercontent.com/sbhan3967-png/omunim-live-rate-updates/main/OMUNIM-Live-Rate-Extension-v1.7.zip",
-  "notes": "v1.7: stone table (CS/DIA) ka amount ab judta hai — GR1 jaisi item par Rs 73,935 chhoot raha tha."
+  "version": "1.8",
+  "url": "https://raw.githubusercontent.com/sbhan3967-png/omunim-live-rate-updates/main/OMUNIM-Live-Rate-Extension-v1.8.zip",
+  "notes": "v1.8: auto-adjust — item khulte hi OMUNIM ke apne Metal Amount / Total / GST / Price / Final Price live rate se correct ho jate hain (LIVE mark ke saath, display-only); popup me Auto-adjust toggle."
 }
